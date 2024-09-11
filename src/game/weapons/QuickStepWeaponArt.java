@@ -4,7 +4,6 @@ import edu.monash.fit2099.engine.actions.Action;
 import edu.monash.fit2099.engine.actors.Actor;
 import edu.monash.fit2099.engine.positions.Exit;
 import edu.monash.fit2099.engine.positions.GameMap;
-import edu.monash.fit2099.engine.positions.Location;
 
 import java.util.ArrayList;
 import java.util.Random;
@@ -23,8 +22,7 @@ public class QuickStepWeaponArt implements WeaponArt{
         ArrayList<Action> actions = new ArrayList<>();
 
         for (Exit exit : map.locationOf(attacker).getExits()) {
-            Location destination = exit.getDestination();
-            if (destination.canActorEnter(attacker)) {
+            if (exit.getDestination().canActorEnter(attacker)) {
                 actions.add(exit.getDestination().getMoveAction(attacker, "around", exit.getHotKey()));
             }
         }
