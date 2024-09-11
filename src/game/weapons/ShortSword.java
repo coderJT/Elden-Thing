@@ -20,8 +20,8 @@ public class ShortSword extends WeaponItem {
     /**
      * Constructor.
      */
-    public ShortSword() {
-        super("Short Sword", '!', 100, "slashes", 75);
+    public ShortSword(WeaponArt weaponArt) {
+        super("Short Sword", '!', 100, "slashes", 75, weaponArt);
     }
 
 
