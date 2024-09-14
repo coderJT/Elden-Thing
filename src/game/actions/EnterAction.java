@@ -7,34 +7,44 @@ import edu.monash.fit2099.engine.positions.Location;
 import game.grounds.Gate;
 
 import java.util.List;
+import java.util.Random;
 
 public class EnterAction extends Action {
 
-    private final List<GameMap> nextMaps;
-
-    public EnterAction(List<GameMap> nextMaps) {
-        this.nextMaps = nextMaps;
-    }
+    public EnterAction() {};
 
     @Override
     public String execute(Actor actor, GameMap map) {
         map.removeActor(actor);
+        List<GameMap> nextMaps = Gate.MAPS.get(map);
+        GameMap nextMap;
+
         if (nextMaps.size() == 1) {
-            GameMap nextMap = nextMaps.get(0);
-            for (int x: nextMap.getXRange()) {
-                for (int y: nextMap.getYRange()) {
-                    if (nextMap.at(x,y).getGround().equals(Gate.class)) {
-                        nextMap.addActor(actor, new Location(nextMap, x, y));
-                        return actor + "enter" + nextMap;
+            nextMap = nextMaps.get(0);
+        } else if (nextMaps.size() > 1) {
+            Random rand = new Random();
+             int randomIndex = rand.nextInt(nextMaps.size());
+             nextMap = nextMaps.get(randomIndex);
+        } else {
+            nextMap = null;
+        }
+
+        if (nextMap != null) {
+            for (int x : nextMap.getXRange()) {
+                for (int y : nextMap.getYRange()) {
+                    if (nextMap.at(x, y).getGround() instanceof Gate) {
+                        System.out.println(x + "," + y + ": " + nextMap.at(x, y).getGround());
+                        nextMap.addActor(actor, nextMap.at(x, y));
+                        return actor + " enters " + nextMap;
                     }
                 }
             }
         }
-        return "";
+        return null;
     }
 
     @Override
     public String menuDescription(Actor actor) {
-        return actor + "enter Gate";
+        return actor + " enter Gate";
     }
 }
