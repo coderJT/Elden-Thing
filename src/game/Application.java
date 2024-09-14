@@ -129,5 +129,14 @@ public class Application {
         gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
 
         world.run();
+
+        for (String line : FancyMessage.YOU_DIED.split("\n")) {
+            new Display().println(line);
+            try {
+                Thread.sleep(200);
+            } catch (Exception exception) {
+                exception.printStackTrace();
+            }
+        }
     }
 }

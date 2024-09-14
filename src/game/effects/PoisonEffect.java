@@ -24,5 +24,9 @@ public class PoisonEffect extends StatusEffect {
         }
 
         actor.hurt(DAMAGE);
+
+        if (!actor.isConscious()) {
+            actor.unconscious(location.map());
+        }
     }
 }
