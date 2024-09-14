@@ -88,8 +88,8 @@ public class Application {
         nextMaps.add(beluratTower);
         nextMaps.add(beluratSewers);
 
-//        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
-        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
+        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
+//        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
 
         beluratTower.at(0, 8).setGround(new Gate(beluratTower, gravesitePlain));
         beluratSewers.at(0, 4).setGround(new Gate(beluratSewers, gravesitePlain));
