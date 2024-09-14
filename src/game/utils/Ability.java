@@ -10,5 +10,7 @@ package game.utils;
 public enum Ability {
     CAN_ENTER_FLOOR,
     BURNABLE,
-    CAN_ATTACK
+    CAN_ATTACK,
+    CAN_BE_POISONED,
+    CAN_ENTER_MAPS
 }
