@@ -38,6 +38,8 @@ public class Player extends Actor {
         this.addCapability(Status.HOSTILE_TO_ENEMY);
         this.addCapability(Ability.CAN_ENTER_FLOOR);
         this.addCapability(Ability.BURNABLE);
+        this.addCapability(Ability.CAN_ENTER_MAPS);
+        this.addCapability(Ability.CAN_BE_POISONED);
         this.setIntrinsicWeapon(new BareFist());
         this.addAttribute(BaseActorAttributes.MANA, new BaseActorAttribute(mana));
         this.addAttribute(PlayerAttributes.STRENGTH, new BaseActorAttribute(strength));
