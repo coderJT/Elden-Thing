@@ -1,5 +1,6 @@
 package game;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
@@ -12,10 +13,7 @@ import game.actors.Player;
 import game.consumables.FlaskOfHealing;
 import game.consumables.FlaskOfRejuvenation;
 import game.consumables.ShadowtreeFragment;
-import game.grounds.Dirt;
-import game.grounds.Floor;
-import game.grounds.Puddle;
-import game.grounds.Wall;
+import game.grounds.*;
 import game.utils.FancyMessage;
 import game.weapons.GreatKnife;
 import game.weapons.ShortSword;
@@ -40,9 +38,9 @@ public class Application {
         World world = new World(new Display());
 
         FancyGroundFactory groundFactory = new FancyGroundFactory(new Dirt(),
-                new Wall(), new Floor(), new Puddle());
+                new Wall(), new Floor(), new Puddle(), new PoisonSwamp());
 
-        List<String> map = Arrays.asList(
+        List<String> gravesite = Arrays.asList(
                 "..........~~~~~~~...~~~~~~~......~...........",
                 "~..........~~~~~....~~~~~~...................",
                 "~~.........~~~~.....~~~~~~...................",
@@ -54,23 +52,66 @@ public class Application {
                 "~~~~~.........~~~~~~~~.......~~~~~~~.........",
                 "~~~~~~.......~~~~~~~~~~.....~~~~~~~~.........");
 
-        GameMap gameMap = new GameMap("Gravesite Plain", groundFactory, map);
+        GameMap gravesitePlain = new GameMap("Gravesite Plain", groundFactory, gravesite);
+
+        List<String> tower = Arrays.asList(
+                "###########........................##########",
+                "#____#____#......................._____#____#",
+                "#____#_.._#.#...~~~.......~~~....#____#____##",
+                "###_~~____###...~~~..~~~..~~~...####______###",
+                "###...____###..~~~~..~~~~..~~~...######_____#",
+                "##~~###..####..~~~...~~~.....~~~..####..#####",
+                "##__.....####..~~~.~~~~~..~~~....#####____###",
+                "###..##..##.#..~~..~~~~~..~~~~....####~..####",
+                "#....__..__.#..~~..~~~~~~..~~....__~~~~######",
+                "###########....................##############"
+        );
+
+        GameMap beluratTower = new GameMap("Belurat, Tower Settlement", groundFactory, tower);
+
+        List<String> sewers = Arrays.asList(
+                "##++++++#####++++++++~~~~~++++",
+                "##+++++++###+++++++++~~~~~++++",
+                "##++++++++++++++++++~~~~~~~++~",
+                "###+++++++++++++++.~~~~~~~~.~~",
+                "~~~~~.+++++~~~++++~~~~~~~~~..~",
+                "~~~~~~~~~~~~~~~++++~~~~+++~...",
+                "~~~~+~~~~~~~~~~+++++~~~~~~~###",
+                "+~~~~++####~~~~~++++##.~++~###",
+                "++~~+++#####~~~~~++###++~~~###",
+                "+~~++++######~~~~++###++~~~###"
+        );
+
+        GameMap beluratSewers = new GameMap("Belurat Sewers", groundFactory, sewers);
+
+        List<GameMap> nextMaps = new ArrayList<>();
+        nextMaps.add(beluratTower);
+        nextMaps.add(beluratSewers);
+
+//        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
+        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
+
+        beluratTower.at(0, 8).setGround(new Gate(beluratTower, gravesitePlain));
+        beluratSewers.at(0, 4).setGround(new Gate(beluratSewers, gravesitePlain));
+
 
         // manually put 5 instances of the Shadowtree Fragment in the game map
-        gameMap.at(8,2).addItem(new ShadowtreeFragment());
-        gameMap.at(15,5).addItem(new ShadowtreeFragment());
-        gameMap.at(26,8).addItem(new ShadowtreeFragment());
-        gameMap.at(40,9).addItem(new ShadowtreeFragment());
-        gameMap.at(39,7).addItem(new ShadowtreeFragment());
+        gravesitePlain.at(8,2).addItem(new ShadowtreeFragment());
+        gravesitePlain.at(15,5).addItem(new ShadowtreeFragment());
+        gravesitePlain.at(26,8).addItem(new ShadowtreeFragment());
+        gravesitePlain.at(40,9).addItem(new ShadowtreeFragment());
+        gravesitePlain.at(39,7).addItem(new ShadowtreeFragment());
 
         // add the Short Sword, Great Knife, Flask of Rejuvenation and Flask of Healing into the small shack of the game map
-        gameMap.at(6,4).addItem(new GreatKnife());
-        gameMap.at(8,4).addItem(new ShortSword());
-        gameMap.at(6,5).addItem(new FlaskOfHealing());
-        gameMap.at(8,5).addItem(new FlaskOfRejuvenation());
+        gravesitePlain.at(6,4).addItem(new GreatKnife());
+        gravesitePlain.at(8,4).addItem(new ShortSword());
+        gravesitePlain.at(6,5).addItem(new FlaskOfHealing());
+        gravesitePlain.at(8,5).addItem(new FlaskOfRejuvenation());
 
 
-        world.addGameMap(gameMap);
+        world.addGameMap(gravesitePlain);
+        world.addGameMap(beluratTower);
+        world.addGameMap(beluratSewers);
 
         // BEHOLD, ELDEN THING!
         for (String line : FancyMessage.TITLE.split("\n")) {
@@ -83,9 +124,9 @@ public class Application {
         }
 
         Player player = new Player("Tarnished", '@', 150, 100, 5);
-        world.addPlayer(player, gameMap.at(7, 4));
+        world.addPlayer(player, gravesitePlain.at(7, 4));
 
-        gameMap.at(42, 4).addActor(new FurnaceGolem(player));
+        gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
 
         world.run();
     }
