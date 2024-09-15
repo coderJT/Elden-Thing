@@ -9,10 +9,23 @@ import game.grounds.Gate;
 import java.util.List;
 import java.util.Random;
 
+/**
+ * Class representing an action to enter
+ * @author Bryan Lau
+ */
 public class EnterAction extends Action {
 
+    /**
+     * Constructor
+     */
     public EnterAction() {};
 
+    /**
+     * Move actor to the next map
+     * @param actor The actor performing the action.
+     * @param map The map the actor is on.
+     * @return A description of the outcome
+     */
     @Override
     public String execute(Actor actor, GameMap map) {
         map.removeActor(actor);
@@ -43,6 +56,11 @@ public class EnterAction extends Action {
         return null;
     }
 
+    /**
+     * Description of the action in the menu
+     * @param actor The actor performing the action.
+     * @return a string describing the action
+     */
     @Override
     public String menuDescription(Actor actor) {
         return actor + " enter Gate";
