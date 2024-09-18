@@ -15,6 +15,7 @@ import game.consumables.FlaskOfRejuvenation;
 import game.consumables.ShadowtreeFragment;
 import game.grounds.*;
 import game.utils.FancyMessage;
+import game.utils.Maps;
 import game.weapons.GreatKnife;
 import game.weapons.ShortSword;
 
@@ -40,56 +41,16 @@ public class Application {
         FancyGroundFactory groundFactory = new FancyGroundFactory(new Dirt(),
                 new Wall(), new Floor(), new Puddle(), new PoisonSwamp());
 
-        List<String> gravesite = Arrays.asList(
-                "..........~~~~~~~...~~~~~~~......~...........",
-                "~..........~~~~~....~~~~~~...................",
-                "~~.........~~~~.....~~~~~~...................",
-                "~~~..#####..~~.....~~~~~~~...................",
-                "~~~..#___#........~~~~~~~~~..................",
-                "~~~..#___#.......~~~~~~.~~~..................",
-                "~~~..##_##......~~~~~~.......................",
-                "~~~~...........~~~~~~~...........~~..........",
-                "~~~~~.........~~~~~~~~.......~~~~~~~.........",
-                "~~~~~~.......~~~~~~~~~~.....~~~~~~~~.........");
-
-        GameMap gravesitePlain = new GameMap("Gravesite Plain", groundFactory, gravesite);
-
-        List<String> tower = Arrays.asList(
-                "###########........................##########",
-                "#____#____#......................._____#____#",
-                "#____#_.._#.#...~~~.......~~~....#____#____##",
-                "###_~~____###...~~~..~~~..~~~...####______###",
-                "###...____###..~~~~..~~~~..~~~...######_____#",
-                "##~~###..####..~~~...~~~.....~~~..####..#####",
-                "##__.....####..~~~.~~~~~..~~~....#####____###",
-                "###..##..##.#..~~..~~~~~..~~~~....####~..####",
-                "#....__..__.#..~~..~~~~~~..~~....__~~~~######",
-                "###########....................##############"
-        );
-
-        GameMap beluratTower = new GameMap("Belurat, Tower Settlement", groundFactory, tower);
-
-        List<String> sewers = Arrays.asList(
-                "##++++++#####++++++++~~~~~++++",
-                "##+++++++###+++++++++~~~~~++++",
-                "##++++++++++++++++++~~~~~~~++~",
-                "###+++++++++++++++.~~~~~~~~.~~",
-                "~~~~~.+++++~~~++++~~~~~~~~~..~",
-                "~~~~~~~~~~~~~~~++++~~~~+++~...",
-                "~~~~+~~~~~~~~~~+++++~~~~~~~###",
-                "+~~~~++####~~~~~++++##.~++~###",
-                "++~~+++#####~~~~~++###++~~~###",
-                "+~~++++######~~~~++###++~~~###"
-        );
-
-        GameMap beluratSewers = new GameMap("Belurat Sewers", groundFactory, sewers);
+        GameMap gravesitePlain = new GameMap("Gravesite Plain", groundFactory, Maps.GRAVESTIE_PLAIN);
+        GameMap beluratTower = new GameMap("Belurat, Tower Settlement", groundFactory, Maps.BELURAT_TOWER);
+        GameMap beluratSewers = new GameMap("Belurat Sewers", groundFactory, Maps.BELURAT_SEWERS);
 
         List<GameMap> nextMaps = new ArrayList<>();
         nextMaps.add(beluratTower);
         nextMaps.add(beluratSewers);
 
-        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
-//        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
+//        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
+        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
 
         beluratTower.at(0, 8).setGround(new Gate(beluratTower, gravesitePlain));
         beluratSewers.at(0, 4).setGround(new Gate(beluratSewers, gravesitePlain));
