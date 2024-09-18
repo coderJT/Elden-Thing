@@ -74,15 +74,19 @@ public class Player extends Actor {
         // return/print the console menu
         Menu menu = new Menu(actions);
 
-        System.out.println(name + " (" +
-                this.getAttribute(BaseActorAttributes.HEALTH) + "/" +
-                this.getAttributeMaximum(BaseActorAttributes.HEALTH) +
-                ")\n" +
-                "Mana: (" + this.getAttribute(BaseActorAttributes.MANA) + "/" +
-                this.getAttributeMaximum(BaseActorAttributes.MANA) + ")\n" +
-                "Strength: " + this.getAttribute(PlayerAttributes.STRENGTH) );
-
         return menu.showMenu(this, display);
     }
 
+    /**
+     * Displays extra attributes that the player has
+     * @return display for player
+     */
+    @Override
+    public String toString() {
+        return super.toString() + " | Mana : (" +
+                this.getAttribute(BaseActorAttributes.MANA) + "/" +
+                this.getAttributeMaximum(BaseActorAttributes.MANA) + ") | Strength : (" +
+                this.getAttribute(PlayerAttributes.STRENGTH) + "/" +
+                this.getAttributeMaximum(PlayerAttributes.STRENGTH) + ")";
+    }
 }
