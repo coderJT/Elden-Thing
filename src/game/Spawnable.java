@@ -1,0 +1,15 @@
+package game;
+
+import edu.monash.fit2099.engine.positions.Location;
+
+/**
+ * An interface that represents an entity that can spawn entities.
+ */
+public interface Spawnable {
+
+        /**
+        * Spawn an entity at the location.
+        * @param location the location to spawn the entity
+        */
+        void spawn(Location location);
+}
