@@ -1,6 +1,7 @@
 package game.actors;
 
 import edu.monash.fit2099.engine.actors.Actor;
+import edu.monash.fit2099.engine.positions.GameMap;
 import game.behaviours.FollowBehaviour;
 import game.behaviours.WanderBehaviour;
 import game.weapons.Sting;
@@ -17,4 +18,5 @@ public class ManFly extends Enemy {
         this.setIntrinsicWeapon(new Sting());
 
     }
+
 }
