@@ -1,7 +1,6 @@
 package game;
 
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 import edu.monash.fit2099.engine.displays.Display;
@@ -41,7 +40,7 @@ public class Application {
         FancyGroundFactory groundFactory = new FancyGroundFactory(new Dirt(),
                 new Wall(), new Floor(), new Puddle(), new PoisonSwamp());
 
-        GameMap gravesitePlain = new GameMap("Gravesite Plain", groundFactory, Maps.GRAVESTIE_PLAIN);
+        GameMap gravesitePlain = new GameMap("Gravesite Plain", groundFactory, Maps.GRAVESITE_PLAIN);
         GameMap beluratTower = new GameMap("Belurat, Tower Settlement", groundFactory, Maps.BELURAT_TOWER);
         GameMap beluratSewers = new GameMap("Belurat Sewers", groundFactory, Maps.BELURAT_SEWERS);
 
@@ -88,6 +87,20 @@ public class Application {
         world.addPlayer(player, gravesitePlain.at(7, 4));
 
         gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
+
+        // manually set 5 graveyards in Belurat Tower game map
+        beluratTower.at(1, 1).setGround(new Graveyard(player));
+        beluratTower.at(8, 8).setGround(new Graveyard(player));
+        beluratTower.at(5, 5).setGround(new Graveyard(player));
+        beluratTower.at(3, 3).setGround(new Graveyard(player));
+        beluratTower.at(6, 6).setGround(new Graveyard(player));
+
+        // manually set 5 graveyards in Belurat Sewers game map
+        beluratSewers.at(1, 1).setGround(new Graveyard(player));
+        beluratSewers.at(8, 8).setGround(new Graveyard(player));
+        beluratSewers.at(5, 5).setGround(new Graveyard(player));
+        beluratSewers.at(3, 3).setGround(new Graveyard(player));
+        beluratSewers.at(6, 6).setGround(new Graveyard(player));
 
         world.run();
 
