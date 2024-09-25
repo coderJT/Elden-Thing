@@ -2,7 +2,10 @@ package game.effects;
 
 import edu.monash.fit2099.engine.actors.Actor;
 import edu.monash.fit2099.engine.actors.StatusEffect;
+import edu.monash.fit2099.engine.positions.Exit;
 import edu.monash.fit2099.engine.positions.Location;
+
+import java.util.Objects;
 
 /**
  * A class representing poison status effect
@@ -39,8 +42,18 @@ public class PoisonEffect extends StatusEffect {
     public void tick(Location location, Actor actor) {
         count++;
 
-        if (count > 3) {
+        // check if the actor is on poison swamp which the damage lasts for 3 turns
+        if ((location.getGround().getDisplayChar() == '+') && count > 3) {
             actor.removeStatusEffect(this);
+        }
+
+        // check if the actor is stung by man-fly which is at the actor's surroundings and the damage lasts for 2 turns
+        for (Exit exit : location.getExits()){
+            if ( exit.getDestination().containsAnActor()
+                    && (exit.getDestination().getActor().getDisplayChar() == '%')
+                    && count > 2) {
+                actor.removeStatusEffect(this);
+            }
         }
 
         actor.hurt(DAMAGE);
