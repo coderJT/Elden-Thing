@@ -30,7 +30,7 @@ public class Graveyard extends Ground implements Spawnable {
     @Override
     public void tick(Location location) {
         spawn(location);
-        System.out.println(location.map());
+        //System.out.println(location.map());
     }
 
     @Override
@@ -38,7 +38,7 @@ public class Graveyard extends Ground implements Spawnable {
         Random random = new Random();
 
         if (location.map().toString().equals("Belurat, Tower Settlement") && random.nextInt(100) < SPAWN_SPIRIT_CHANCE && !location.containsAnActor()) {
-            System.out.println("Spawning spirit");
+            //System.out.println("Spawning spirit");
             location.addActor(new Spirit(target));
 
 //            List<Exit> exits = location.getExits();
@@ -50,11 +50,9 @@ public class Graveyard extends Ground implements Spawnable {
 //
 //                }
             } else if (location.map().toString().equals("Belurat Sewers") && random.nextInt(100) < SPAWN_MANFLY_CHANCE && !location.containsAnActor()){
-            System.out.println("spawning manfly");
+            //System.out.println("spawning manfly");
             location.addActor(new ManFly(target));
         }
-
-
 
         }
 
