@@ -11,7 +11,7 @@ public class Maps {
     /**
      * Gravesite Plain
      */
-    public static List<String> GRAVESTIE_PLAIN = Arrays.asList(
+    public static List<String> GRAVESITE_PLAIN = Arrays.asList(
             "..........~~~~~~~...~~~~~~~......~...........",
             "~..........~~~~~....~~~~~~...................",
             "~~.........~~~~.....~~~~~~...................",
