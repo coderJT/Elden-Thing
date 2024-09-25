@@ -31,6 +31,7 @@ public class Sting extends IntrinsicWeapon {
         target.hurt(damage);
 
         if (rand.nextInt(HUNDRED_PERCENT) < POISON_CHANCE && target.hasCapability(Ability.CAN_BE_POISONED)) {
+            //System.out.println("manfly poisoning tarnished");
             target.addStatusEffect(new PoisonEffect(POISON_DAMAGE));
 
         }
