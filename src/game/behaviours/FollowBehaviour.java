@@ -47,8 +47,8 @@ public class FollowBehaviour implements Behaviour {
 
         int currentDistance = distance(here, there);
 
-        if (target.hasCapability(Status.FOLLOWED_BY_ENEMY)){
-            System.out.println(actor + " is following " + target);
+        if (actor.hasCapability(Status.FOLLOWING_PLAYER)){
+            System.out.println(toString(actor));
             for (Exit exit : here.getExits()) {
                 Location destination = exit.getDestination();
                 if (destination.canActorEnter(actor)) {
@@ -74,5 +74,9 @@ public class FollowBehaviour implements Behaviour {
         int dx = a.x() - b.x();
         int dy = a.y() - b.y();
         return (int) Math.sqrt(dx * dx + dy * dy);
+    }
+
+    public String toString(Actor actor) {
+    	return actor + " is following " + target;
     }
 }
