@@ -49,8 +49,8 @@ public class Application {
         nextMaps.add(beluratTower);
         nextMaps.add(beluratSewers);
 
-//        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
-        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
+        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
+//        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
 
         beluratTower.at(0, 8).setGround(new Gate(beluratTower, gravesitePlain));
         beluratSewers.at(0, 4).setGround(new Gate(beluratSewers, gravesitePlain));
@@ -87,7 +87,8 @@ public class Application {
         Player player = new Player("Tarnished", '@', 150, 100, 5);
         world.addPlayer(player, gravesitePlain.at(7, 4));
 
-        gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
+//        gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
+        gravesitePlain.at(8, 7).addActor(new FurnaceGolem(player));
 
         world.run();
 
