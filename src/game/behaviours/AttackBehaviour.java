@@ -9,7 +9,7 @@ import game.actions.AttackAction;
 import game.utils.Status;
 
 /**
- * A class that represents the Stomp behaviour.
+ * A class that represents the attack behaviour.
  * @author Tan Wei Liang
  * @version 1.0
  * @since 2024-09-02
@@ -17,12 +17,12 @@ import game.utils.Status;
 public class AttackBehaviour implements Behaviour {
 
     /**
-     * The target of the stomp behaviour
+     * The target of the attack behaviour
      */
     private final Actor target;
 
     /**
-     * The maximum distance between the actor and the target to stomp the target
+     * The maximum distance between the actor and the target to attack the target
      */
     private final int ADJACENT_DISTANCE = 1;
 
@@ -33,7 +33,7 @@ public class AttackBehaviour implements Behaviour {
 
     /**
      * Constructor.
-     * @param target the target actor that the actor will stomp
+     * @param target the target actor that the actor will attack
      */
     public AttackBehaviour(Actor target) {
         this.target = target;
