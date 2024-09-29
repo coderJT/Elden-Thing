@@ -14,6 +14,8 @@ import java.util.TreeMap;
  * Class representing the Furnace Golem
  *
  * @author Adrian Kristanto
+ * Modified by:
+ * @author Tan Wei Liang
  */
 public class FurnaceGolem extends Enemy {
 

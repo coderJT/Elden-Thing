@@ -26,13 +26,20 @@ public class Stomp extends IntrinsicWeapon {
     private final int CHANCE_OF_EXPLOSION = 10;
 
     /**
-     * Constructor.
+     * Constructor for stomp.
      */
     public Stomp() {
         super(100, "stomps", 5);
     }
 
 
+    /**
+     * Attack the target with the stomp action.
+     * @param attacker the Actor attacking
+     * @param target the Actor being attacked
+     * @param map the GameMap containing the Actors
+     * @return a string describing the attack
+     */
     @Override
     public String attack(Actor attacker, Actor target, GameMap map) {
 

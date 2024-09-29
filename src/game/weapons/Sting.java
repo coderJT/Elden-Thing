@@ -8,10 +8,26 @@ import game.utils.Ability;
 
 import java.util.Random;
 
+/**
+ * A class that represents the Sting intrinsic weapon.
+ *
+ * @author Tan Wei Liang
+ */
 public class Sting extends IntrinsicWeapon {
 
+    /**
+     * The percentage of 100
+     */
     private final int HUNDRED_PERCENT = 100;
+
+    /**
+     * The chance of poisoning the target
+     */
     private final int POISON_CHANCE = 30;
+
+    /**
+     * The damage of the poison
+     */
     private final int POISON_DAMAGE = 10;
 
     /**
@@ -21,6 +37,13 @@ public class Sting extends IntrinsicWeapon {
         super(20, "stings", 25);
     }
 
+    /**
+     * Attack the target with the Sting.
+     * @param attacker the Actor attacking
+     * @param target the Actor being attacked
+     * @param map the GameMap containing the Actors
+     * @return a string describing the attack
+     */
     @Override
     public String attack(Actor attacker, Actor target, GameMap map) {
         Random rand = new Random();
@@ -31,7 +54,6 @@ public class Sting extends IntrinsicWeapon {
         target.hurt(damage);
 
         if (rand.nextInt(HUNDRED_PERCENT) < POISON_CHANCE && target.hasCapability(Ability.CAN_BE_POISONED)) {
-            //System.out.println("manfly poisoning tarnished");
             target.addStatusEffect(new PoisonEffect(POISON_DAMAGE));
 
         }

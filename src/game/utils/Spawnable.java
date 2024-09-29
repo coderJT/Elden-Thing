@@ -1,9 +1,11 @@
-package game;
+package game.utils;
 
 import edu.monash.fit2099.engine.positions.Location;
 
 /**
  * An interface that represents an entity that can spawn entities.
+ *
+ * @author Tan Wei Liang
  */
 public interface Spawnable {
 

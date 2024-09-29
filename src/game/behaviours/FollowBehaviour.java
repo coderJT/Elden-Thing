@@ -8,6 +8,7 @@ import edu.monash.fit2099.engine.positions.Location;
 import edu.monash.fit2099.engine.actions.MoveActorAction;
 import edu.monash.fit2099.engine.actors.Behaviour;
 import game.utils.Status;
+import edu.monash.fit2099.engine.displays.Display;
 
 /**
  * A class that represents the behaviour of an Actor following another Actor.
@@ -48,7 +49,8 @@ public class FollowBehaviour implements Behaviour {
         int currentDistance = distance(here, there);
 
         if (actor.hasCapability(Status.FOLLOWING_PLAYER)){
-            System.out.println(toString(actor));
+            Display display = new Display();
+            display.print(toString(actor));
             for (Exit exit : here.getExits()) {
                 Location destination = exit.getDestination();
                 if (destination.canActorEnter(actor)) {
