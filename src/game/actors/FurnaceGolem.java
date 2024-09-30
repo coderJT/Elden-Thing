@@ -13,7 +13,7 @@ import game.utils.Ability;
 import game.utils.Status;
 import game.actions.AttackAction;
 import game.behaviours.FollowBehaviour;
-import game.behaviours.StompBehaviour;
+import game.behaviours.AttackBehaviour;
 import game.behaviours.WanderBehaviour;
 import game.weapons.FurnaceWeapon;
 
@@ -55,7 +55,7 @@ public class FurnaceGolem extends Actor {
         super("Furnace Golem", 'A', 1000);
         this.behaviours.put(THIRD_PRIORITY, new WanderBehaviour());
         this.behaviours.put(SECOND_PRIORITY, new FollowBehaviour(actor));
-        this.behaviours.put(FIRST_PRIORITY, new StompBehaviour(actor));
+        this.behaviours.put(FIRST_PRIORITY, new AttackBehaviour(actor));
         this.setIntrinsicWeapon(new FurnaceWeapon());
     }
 
