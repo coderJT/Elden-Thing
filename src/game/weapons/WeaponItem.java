@@ -51,7 +51,7 @@ public class WeaponItem extends Item implements Weapon{
         Random rand = new Random();
         String result = "";
 
-        if (this.weaponArt != null && attacker.hasAttribute(BaseActorAttributes.MANA)) {
+        if (this.weaponArt != null) {
             if (attacker.getAttribute(BaseActorAttributes.MANA) >= this.weaponArt.getManaRequired()) {
                 result += weaponArt.specialEffect(attacker, target, map) + '\n';
             }
