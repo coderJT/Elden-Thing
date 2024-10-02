@@ -21,13 +21,19 @@ public class PoisonEffect extends StatusEffect {
     private int count;
 
     /**
+     * the maximum ticks of this effect
+     */
+    private final int MAX_TICKS;
+
+    /**
      * Constructor
      * @param damage for poison effect
      */
-    public PoisonEffect(int damage) {
+    public PoisonEffect(int damage, int max_ticks) {
         super("poison");
         this.DAMAGE = damage;
         this.count = 0;
+        this.MAX_TICKS = max_ticks;
     }
 
     /**
@@ -39,14 +45,13 @@ public class PoisonEffect extends StatusEffect {
     public void tick(Location location, Actor actor) {
         count++;
 
-        if (count > 3) {
+        if (count > MAX_TICKS) {
             actor.removeStatusEffect(this);
-        }
-
-        actor.hurt(DAMAGE);
-
-        if (!actor.isConscious()) {
-            actor.unconscious(location.map());
+        } else {
+            actor.hurt(DAMAGE);
+            if (!actor.isConscious()) {
+                actor.unconscious(location.map());
+            }
         }
     }
 }

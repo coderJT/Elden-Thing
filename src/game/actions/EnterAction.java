@@ -46,8 +46,8 @@ public class EnterAction extends Action {
             for (int x : nextMap.getXRange()) {
                 for (int y : nextMap.getYRange()) {
                     if (nextMap.at(x, y).getGround().getClass().equals(Gate.class)) {
-                        nextMap.addActor(actor, nextMap.at(x, y));
                         map.removeActor(actor);
+                        nextMap.addActor(actor, nextMap.at(x, y));
                         return actor + " enters " + nextMap;
                     }
                 }

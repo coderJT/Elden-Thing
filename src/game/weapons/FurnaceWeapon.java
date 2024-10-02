@@ -27,7 +27,7 @@ public class FurnaceWeapon extends IntrinsicWeapon {
         String result = super.attack(attacker, target, map);
         Random rand = new Random();
         int limit = 100;
-        if (rand.nextInt(limit) < this.EXPLOSION_RATE) {
+        if (!(rand.nextInt(limit) < this.EXPLOSION_RATE)) {
             return result + "\n" + attacker + " misses the explosion";
         }
 
