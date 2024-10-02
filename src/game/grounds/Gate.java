@@ -60,16 +60,6 @@ public class Gate extends Ground {
             return new ActionList(new EnterAction());
         }
 
-        return super.allowableActions(actor, location, direction);
-    }
-
-    /**
-     * Only actor that can go through different maps can enter the gate
-     * @param actor the Actor to check
-     * @return boolean value
-     */
-    @Override
-    public boolean canActorEnter(Actor actor) {
-        return actor.hasCapability(Ability.CAN_ENTER_MAPS);
+        return new ActionList();
     }
 }
