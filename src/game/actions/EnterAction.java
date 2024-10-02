@@ -5,6 +5,7 @@ import edu.monash.fit2099.engine.actors.Actor;
 import edu.monash.fit2099.engine.positions.GameMap;
 import edu.monash.fit2099.engine.positions.Location;
 import game.grounds.Gate;
+import game.utils.Ability;
 
 import java.util.List;
 import java.util.Random;
@@ -28,7 +29,6 @@ public class EnterAction extends Action {
      */
     @Override
     public String execute(Actor actor, GameMap map) {
-        map.removeActor(actor);
         List<GameMap> nextMaps = Gate.MAPS.get(map);
         GameMap nextMap;
 
@@ -45,9 +45,9 @@ public class EnterAction extends Action {
         if (nextMap != null) {
             for (int x : nextMap.getXRange()) {
                 for (int y : nextMap.getYRange()) {
-                    if (nextMap.at(x, y).getGround() instanceof Gate) {
-                        System.out.println(x + "," + y + ": " + nextMap.at(x, y).getGround());
+                    if (nextMap.at(x, y).getGround().getClass().equals(Gate.class)) {
                         nextMap.addActor(actor, nextMap.at(x, y));
+                        map.removeActor(actor);
                         return actor + " enters " + nextMap;
                     }
                 }
