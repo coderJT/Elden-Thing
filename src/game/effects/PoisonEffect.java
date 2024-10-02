@@ -42,16 +42,16 @@ public class PoisonEffect extends StatusEffect {
     public void tick(Location location, Actor actor) {
         count++;
 
-        // check if the actor is on poison swamp which the damage lasts for 3 turns
-        if ((location.getGround().getDisplayChar() == '+') && count > 3) {
+        // check if the conscious actor is on poison swamp which the damage lasts for 3 turns
+        if (count > 3 && actor.isConscious()) {
             actor.removeStatusEffect(this);
         }
 
-        // check if the actor is stung by man-fly which is at the actor's surroundings and the damage lasts for 2 turns
+        // check if the conscious actor is stung by man-fly which is at the actor's surroundings and the damage lasts for 2 turns
         for (Exit exit : location.getExits()){
             if ( exit.getDestination().containsAnActor()
                     && (exit.getDestination().getActor().getDisplayChar() == '%')
-                    && count > 2) {
+                    && count > 1 && actor.isConscious())  {
                 actor.removeStatusEffect(this);
             }
         }
