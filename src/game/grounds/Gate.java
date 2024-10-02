@@ -70,10 +70,6 @@ public class Gate extends Ground {
      */
     @Override
     public boolean canActorEnter(Actor actor) {
-        if (actor.hasCapability(Ability.CAN_ENTER_MAPS)) {
-            return true;
-        }
-
-        return false;
+        return actor.hasCapability(Ability.CAN_ENTER_MAPS);
     }
 }
