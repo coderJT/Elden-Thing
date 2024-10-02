@@ -2,6 +2,7 @@ package game.weapons;
 
 import edu.monash.fit2099.engine.actors.Actor;
 import edu.monash.fit2099.engine.items.PickUpAction;
+import edu.monash.fit2099.engine.weapons.Weapon;
 import game.utils.PlayerAttributes;
 
 /**
@@ -20,9 +21,9 @@ public class GreatKnife extends WeaponItem {
     /**
      * Constructor.
      */
-    public GreatKnife() {
-            super("Great Knife", '†', 75, "stabs", 60);
-        }
+    public GreatKnife(WeaponArt weaponArt) {
+            super("Great Knife", '†', 75, "stabs", 60, weaponArt);
+    }
 
     /**
      * Get the PickUpAction of the Great Knife if the actor has the required strength to pick up the Great Knife.
@@ -43,6 +44,6 @@ public class GreatKnife extends WeaponItem {
      */
     @Override
     public String toString() {
-        return "Great Knife";
+        return "Great Knife" + (weaponArt != null ? " with " + weaponArt.getName() : " (No weapon art)");
     }
 }
