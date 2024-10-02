@@ -27,7 +27,7 @@ public class PoisonSwamp extends Ground {
     @Override
     public void tick(Location location) {
         if (location.containsAnActor() && location.getActor().hasCapability(Ability.CAN_BE_POISONED)) {
-            location.getActor().addStatusEffect(new PoisonEffect(DAMAGE));
+            location.getActor().addStatusEffect(new PoisonEffect(DAMAGE, 3));
         }
     }
 }
