@@ -17,6 +17,8 @@ import game.utils.FancyMessage;
 import game.utils.Maps;
 import game.weapons.GreatKnife;
 import game.weapons.ShortSword;
+import spawnables.ManFlySpawn;
+import spawnables.SpiritSpawn;
 
 /**
  * The main class to start the game.
@@ -89,18 +91,18 @@ public class Application {
         gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
 
         // manually set 5 graveyards in Belurat Tower game map
-        beluratTower.at(1, 1).setGround(new Graveyard(player));
-        beluratTower.at(8, 8).setGround(new Graveyard(player));
-        beluratTower.at(5, 5).setGround(new Graveyard(player));
-        beluratTower.at(3, 3).setGround(new Graveyard(player));
-        beluratTower.at(6, 6).setGround(new Graveyard(player));
+        beluratTower.at(1, 1).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+        beluratTower.at(8, 8).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+        beluratTower.at(5, 5).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+        beluratTower.at(3, 3).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+        beluratTower.at(6, 6).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
 
         // manually set 5 graveyards in Belurat Sewers game map
-        beluratSewers.at(1, 1).setGround(new Graveyard(player));
-        beluratSewers.at(8, 8).setGround(new Graveyard(player));
-        beluratSewers.at(5, 5).setGround(new Graveyard(player));
-        beluratSewers.at(3, 3).setGround(new Graveyard(player));
-        beluratSewers.at(6, 6).setGround(new Graveyard(player));
+        beluratSewers.at(1, 1).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
+        beluratSewers.at(8, 8).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
+        beluratSewers.at(5, 5).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
+        beluratSewers.at(3, 3).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
+        beluratSewers.at(6, 6).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
 
         world.run();
 
