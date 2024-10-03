@@ -52,6 +52,11 @@ public class AttackAction extends Action {
         this.direction = direction;
     }
 
+    public AttackAction(Actor target) {
+        this.target = target;
+    }
+
+
     /**
      * Execute the attack action.
      * @param actor The actor performing the action.
@@ -79,7 +84,15 @@ public class AttackAction extends Action {
      */
     @Override
     public String menuDescription(Actor actor) {
-        return actor + " attacks " + target + " at " + direction + " with " + (weapon != null ? weapon : "Intrinsic Weapon");
+        String result = "";
+        if (direction != null){
+            result = actor + " attacks " + target + " at " + direction + " with " + (weapon != null ? weapon : "Intrinsic Weapon");
+        } else{
+            result = actor + " attacks " + target + " with " + (weapon != null ? weapon : "Intrinsic Weapon");
+        }
+
+        return result;
     }
+
 }
 
