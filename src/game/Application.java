@@ -50,8 +50,8 @@ public class Application {
         nextMaps.add(beluratTower);
         nextMaps.add(beluratSewers);
 
-//        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
-        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
+        gravesitePlain.at(44,4).setGround(new Gate(gravesitePlain, nextMaps));
+//        gravesitePlain.at(7,6).setGround(new Gate(gravesitePlain, nextMaps));
         beluratTower.at(0, 8).setGround(new Gate(beluratTower, gravesitePlain));
         beluratSewers.at(0, 4).setGround(new Gate(beluratSewers, gravesitePlain));
 
@@ -66,7 +66,7 @@ public class Application {
         // add the Short Sword, Great Knife, Flask of Rejuvenation and Flask of Healing into the small shack of the game map
         gravesitePlain.at(6,4).addItem(new GreatKnife(new LifeStealWeaponArt()));
         gravesitePlain.at(8, 4).addItem(new GreatKnife(new QuickStepWeaponArt()));
-        gravesitePlain.at(8,4).addItem(new ShortSword(new QuickStepWeaponArt()));
+        gravesitePlain.at(7,5).addItem(new ShortSword(new QuickStepWeaponArt()));
         gravesitePlain.at(6,5).addItem(new FlaskOfHealing());
         gravesitePlain.at(8,5).addItem(new FlaskOfRejuvenation());
 
