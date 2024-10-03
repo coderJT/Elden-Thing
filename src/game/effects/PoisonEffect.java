@@ -2,10 +2,7 @@ package game.effects;
 
 import edu.monash.fit2099.engine.actors.Actor;
 import edu.monash.fit2099.engine.actors.StatusEffect;
-import edu.monash.fit2099.engine.positions.Exit;
 import edu.monash.fit2099.engine.positions.Location;
-
-import java.util.Objects;
 
 /**
  * A class representing poison status effect
@@ -24,13 +21,19 @@ public class PoisonEffect extends StatusEffect {
     private int count;
 
     /**
+     * the maximum ticks of this effect
+     */
+    private final int MAX_TICKS;
+
+    /**
      * Constructor
      * @param damage for poison effect
      */
-    public PoisonEffect(int damage) {
+    public PoisonEffect(int damage, int max_ticks) {
         super("poison");
         this.DAMAGE = damage;
         this.count = 0;
+        this.MAX_TICKS = max_ticks;
     }
 
     /**
@@ -42,24 +45,14 @@ public class PoisonEffect extends StatusEffect {
     public void tick(Location location, Actor actor) {
         count++;
 
-        // check if the conscious actor is on poison swamp which the damage lasts for 3 turns
-        if (count > 3 && actor.isConscious()) {
+        if (count > MAX_TICKS) {
             actor.removeStatusEffect(this);
-        }
-
-        // check if the conscious actor is stung by man-fly which is at the actor's surroundings and the damage lasts for 2 turns
-        for (Exit exit : location.getExits()){
-            if ( exit.getDestination().containsAnActor()
-                    && (exit.getDestination().getActor().getDisplayChar() == '%')
-                    && count > 1 && actor.isConscious())  {
-                actor.removeStatusEffect(this);
+        } else {
+            actor.hurt(DAMAGE);
+            if (!actor.isConscious()) {
+                actor.unconscious(location.map());
             }
-        }
-
-        actor.hurt(DAMAGE);
-
-        if (!actor.isConscious()) {
-            actor.unconscious(location.map());
         }
     }
 }
+

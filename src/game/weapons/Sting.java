@@ -53,8 +53,9 @@ public class Sting extends IntrinsicWeapon {
 
         target.hurt(damage);
 
+        // if target is poisoned, he will be poisoned at the same tick as the damage, accompanied by poison damage at one following tick
         if (rand.nextInt(HUNDRED_PERCENT) < POISON_CHANCE && target.hasCapability(Ability.CAN_BE_POISONED)) {
-            target.addStatusEffect(new PoisonEffect(POISON_DAMAGE));
+            target.addStatusEffect(new PoisonEffect(POISON_DAMAGE, 2));
 
         }
 
