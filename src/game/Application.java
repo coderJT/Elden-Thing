@@ -16,6 +16,8 @@ import game.grounds.*;
 import game.utils.FancyMessage;
 import game.utils.Maps;
 import game.weapons.GreatKnife;
+import game.weapons.LifeStealWeaponArt;
+import game.weapons.QuickStepWeaponArt;
 import game.weapons.ShortSword;
 
 /**
@@ -62,10 +64,11 @@ public class Application {
         gravesitePlain.at(39,7).addItem(new ShadowtreeFragment());
 
         // add the Short Sword, Great Knife, Flask of Rejuvenation and Flask of Healing into the small shack of the game map
-        gravesitePlain.at(6,4).addItem(new GreatKnife());
-        gravesitePlain.at(8,4).addItem(new ShortSword());
-        gravesitePlain.at(6,5).addItem(new FlaskOfHealing());
-        gravesitePlain.at(8,5).addItem(new FlaskOfRejuvenation());
+        gameMap.at(6,4).addItem(new GreatKnife(new LifeStealWeaponArt()));
+        gameMap.at(8, 4).addItem(new GreatKnife(new QuickStepWeaponArt()));
+        gameMap.at(8,4).addItem(new ShortSword(new QuickStepWeaponArt()));
+        gameMap.at(6,5).addItem(new FlaskOfHealing());
+        gameMap.at(8,5).addItem(new FlaskOfRejuvenation());
 
 
         world.addGameMap(gravesitePlain);
