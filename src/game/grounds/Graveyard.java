@@ -1,9 +1,8 @@
 package game.grounds;
 
-import edu.monash.fit2099.engine.actors.Actor;
 import edu.monash.fit2099.engine.positions.Ground;
 import edu.monash.fit2099.engine.positions.Location;
-import spawnables.Spawnable;
+import game.spawnables.Spawnable;
 
 /**
  * A class that represents the Graveyard.
