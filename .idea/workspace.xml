@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7cfb7f62-173a-43ee-a14b-9cb28f947905" name="Changes" comment="Removed unnecessary checking for weaponart.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/weapons/LifeStealWeaponArt.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/weapons/LifeStealWeaponArt.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/weapons/QuickStepWeaponArt.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/weapons/QuickStepWeaponArt.java" afterDir="false" />
-    </list>
+    <list default="true" id="7cfb7f62-173a-43ee-a14b-9cb28f947905" name="Changes" comment="change: location of shortsword and gate" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -55,7 +51,7 @@
   "keyToString": {
     "Application.Application.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "jtcutie",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
@@ -110,7 +106,31 @@
       <option name="project" value="LOCAL" />
       <updated>1727663725908</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="change: gameMap to graveitePlain">
+      <option name="closed" value="true" />
+      <created>1727924094427</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1727924094427</updated>
+    </task>
+    <task id="LOCAL-00005" summary="unversioned file">
+      <option name="closed" value="true" />
+      <created>1727924309081</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1727924309081</updated>
+    </task>
+    <task id="LOCAL-00006" summary="change: location of shortsword and gate">
+      <option name="closed" value="true" />
+      <created>1727924354525</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1727924354525</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -127,6 +147,9 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="test" />
     <MESSAGE value="Removed unnecessary checking for weaponart." />
-    <option name="LAST_COMMIT_MESSAGE" value="Removed unnecessary checking for weaponart." />
+    <MESSAGE value="change: gameMap to graveitePlain" />
+    <MESSAGE value="unversioned file" />
+    <MESSAGE value="change: location of shortsword and gate" />
+    <option name="LAST_COMMIT_MESSAGE" value="change: location of shortsword and gate" />
   </component>
 </project>
