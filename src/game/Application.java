@@ -17,8 +17,8 @@ import game.utils.FancyMessage;
 import game.utils.Maps;
 import game.weapons.GreatKnife;
 import game.weapons.ShortSword;
-import spawnables.ManFlySpawn;
-import spawnables.SpiritSpawn;
+import game.spawnables.ManFlySpawn;
+import game.spawnables.SpiritSpawn;
 
 /**
  * The main class to start the game.
