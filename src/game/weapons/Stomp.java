@@ -66,7 +66,6 @@ public class Stomp extends IntrinsicWeapon {
 
             if (exit.getDestination().getGround().hasCapability(Ability.BURNABLE)) {
                 exit.getDestination().setGround(new Fire(exit.getDestination().getGround(), map, 5));
-                System.out.println(exit.getDestination().getGround());
             }
         }
         return result + "\n" + attacker + "'s stomp has resulted in a shockwave";
