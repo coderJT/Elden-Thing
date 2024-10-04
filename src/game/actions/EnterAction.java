@@ -45,7 +45,7 @@ public class EnterAction extends Action {
         if (nextMap != null) {
             for (int x : nextMap.getXRange()) {
                 for (int y : nextMap.getYRange()) {
-                    if (nextMap.at(x, y).getGround().getClass().equals(Gate.class)) {
+                    if (nextMap.at(x, y).getGround().getClass().equals(Gate.class) && !nextMap.at(x, y).containsAnActor()) {
                         map.removeActor(actor);
                         nextMap.addActor(actor, nextMap.at(x, y));
                         return actor + " enters " + nextMap;
@@ -53,7 +53,7 @@ public class EnterAction extends Action {
                 }
             }
         }
-        return null;
+        return "Gate has been blocked at " + nextMap;
     }
 
     /**
