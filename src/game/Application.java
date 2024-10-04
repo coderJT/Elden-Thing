@@ -19,6 +19,8 @@ import game.weapons.GreatKnife;
 import game.weapons.LifeStealWeaponArt;
 import game.weapons.QuickStepWeaponArt;
 import game.weapons.ShortSword;
+import game.spawnables.ManFlySpawn;
+import game.spawnables.SpiritSpawn;
 
 /**
  * The main class to start the game.
@@ -42,7 +44,7 @@ public class Application {
         FancyGroundFactory groundFactory = new FancyGroundFactory(new Dirt(),
                 new Wall(), new Floor(), new Puddle(), new PoisonSwamp());
 
-        GameMap gravesitePlain = new GameMap("Gravesite Plain", groundFactory, Maps.GRAVESTIE_PLAIN);
+        GameMap gravesitePlain = new GameMap("Gravesite Plain", groundFactory, Maps.GRAVESITE_PLAIN);
         GameMap beluratTower = new GameMap("Belurat, Tower Settlement", groundFactory, Maps.BELURAT_TOWER);
         GameMap beluratSewers = new GameMap("Belurat Sewers", groundFactory, Maps.BELURAT_SEWERS);
 
@@ -64,11 +66,11 @@ public class Application {
         gravesitePlain.at(39,7).addItem(new ShadowtreeFragment());
 
         // add the Short Sword, Great Knife, Flask of Rejuvenation and Flask of Healing into the small shack of the game map
-        gameMap.at(6,4).addItem(new GreatKnife(new LifeStealWeaponArt()));
-        gameMap.at(8, 4).addItem(new GreatKnife(new QuickStepWeaponArt()));
-        gameMap.at(8,4).addItem(new ShortSword(new QuickStepWeaponArt()));
-        gameMap.at(6,5).addItem(new FlaskOfHealing());
-        gameMap.at(8,5).addItem(new FlaskOfRejuvenation());
+        gravesitePlain.at(6,4).addItem(new GreatKnife(new LifeStealWeaponArt()));
+        gravesitePlain.at(8, 4).addItem(new GreatKnife(new QuickStepWeaponArt()));
+        gravesitePlain.at(7,5).addItem(new ShortSword(new QuickStepWeaponArt()));
+        gravesitePlain.at(6,5).addItem(new FlaskOfHealing());
+        gravesitePlain.at(8,5).addItem(new FlaskOfRejuvenation());
 
 
         world.addGameMap(gravesitePlain);
@@ -90,6 +92,20 @@ public class Application {
 
 //        gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
         gravesitePlain.at(8, 7).addActor(new FurnaceGolem(player));
+
+        // manually set 5 graveyards in Belurat Tower game map
+        beluratTower.at(1, 1).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+        beluratTower.at(8, 8).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+        beluratTower.at(5, 5).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+        beluratTower.at(3, 3).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+        beluratTower.at(6, 6).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
+
+        // manually set 5 graveyards in Belurat Sewers game map
+        beluratSewers.at(1, 1).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
+        beluratSewers.at(8, 8).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
+        beluratSewers.at(5, 5).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
+        beluratSewers.at(3, 3).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
+        beluratSewers.at(6, 6).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
 
         world.run();
 

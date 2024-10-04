@@ -8,6 +8,7 @@ import edu.monash.fit2099.engine.positions.Location;
 import edu.monash.fit2099.engine.actions.MoveActorAction;
 import edu.monash.fit2099.engine.actors.Behaviour;
 import game.utils.Status;
+import edu.monash.fit2099.engine.displays.Display;
 
 /**
  * A class that represents the behaviour of an Actor following another Actor.
@@ -39,16 +40,18 @@ public class FollowBehaviour implements Behaviour {
      */
     @Override
     public Action getAction(Actor actor, GameMap map) {
-        if(!map.contains(target) || !map.contains(actor))
+        if(!map.contains(target) || !map.contains(actor)) {
             return null;
+        }
 
         Location here = map.locationOf(actor);
         Location there = map.locationOf(target);
 
         int currentDistance = distance(here, there);
 
-        if (target.hasCapability(Status.FOLLOWED_BY_ENEMY)){
-            System.out.println(actor + " is following " + target);
+        if (actor.hasCapability(Status.FOLLOWING_PLAYER)){
+            Display display = new Display();
+            display.print(toString(actor));
             for (Exit exit : here.getExits()) {
                 Location destination = exit.getDestination();
                 if (destination.canActorEnter(actor)) {
@@ -74,5 +77,9 @@ public class FollowBehaviour implements Behaviour {
         int dx = a.x() - b.x();
         int dy = a.y() - b.y();
         return (int) Math.sqrt(dx * dx + dy * dy);
+    }
+
+    public String toString(Actor actor) {
+    	return actor + " is following " + target;
     }
 }

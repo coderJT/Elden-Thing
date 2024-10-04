@@ -4,93 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7cfb7f62-173a-43ee-a14b-9cb28f947905" name="Changes" comment="unversioned file">
+    <list default="true" id="7cfb7f62-173a-43ee-a14b-9cb28f947905" name="Changes" comment="Removed unnecessary checking for weaponart.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment-2/game/effects/PoisonEffect.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Assignment-2/game/effects/PoisonEffect.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/Application.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/ConwayGameMap.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/ConwayLocation$NextTurn.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/ConwayLocation.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/Floor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/Player$SleepAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/Player.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/SleepAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/Status.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/conwayslife/Tree.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/Application.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/DemoCapabilities.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/actions/KickAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/actions/WindowSmashAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/actors/Bug.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/actors/Player.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/behaviours/FollowBehaviour.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/behaviours/SpitBehaviour.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/grounds/Crater.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/grounds/Floor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/grounds/LockedDoor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/grounds/Wall.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/items/MartianItem.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/demo/mars/items/Stick.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/GameEntity.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actions/Action.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actions/ActionList.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actions/DoNothingAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actions/MoveActorAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/Actor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/ActorLocationsIterator$ActorIterator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/ActorLocationsIterator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/Behaviour.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/StatusEffect.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/Wallet.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/attributes/ActorAttribute.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/attributes/ActorAttributeOperations.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/attributes/BaseActorAttribute.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/actors/attributes/BaseActorAttributes.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/capabilities/CapabilitySet.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/displays/Display.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/displays/Menu$SortHotkeysFirst.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/displays/Menu.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/displays/Printable.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/displays/UpdatePageAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/items/DropAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/items/Item.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/items/PickUpAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/positions/Exit.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/positions/FancyGroundFactory.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/positions/GameMap.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/positions/Ground.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/positions/GroundFactory.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/positions/Location.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/positions/NumberRange.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/positions/World.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/weapons/IntrinsicWeapon.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/edu/monash/fit2099/engine/weapons/Weapon.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/Application.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/actions/AttackAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/actions/BurnAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/actions/ConsumeAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/actions/EnterAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/actors/FurnaceGolem.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/actors/Player.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/behaviours/AttackBehaviour.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/behaviours/FollowBehaviour.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/behaviours/WanderBehaviour.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/effects/PoisonEffect.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/grounds/Dirt.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/grounds/Fire.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/grounds/Floor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/grounds/Gate.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/grounds/PoisonSwamp.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/grounds/Puddle.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/grounds/Wall.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/utils/Ability.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/utils/FancyMessage.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/utils/Maps.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/utils/PlayerAttributes.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment2/game/utils/Status.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/Application.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/actors/Player.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/actors/Player.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/effects/PoisonEffect.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/effects/PoisonEffect.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/game/weapons/LifeStealWeaponArt.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/weapons/LifeStealWeaponArt.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/game/weapons/QuickStepWeaponArt.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/weapons/QuickStepWeaponArt.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -134,22 +51,17 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Application.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Application.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "jtcutie",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
   }
-}</component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/docs/design/assignment2/sequence_diagram" />
-    </key>
-  </component>
+}]]></component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="project" />
@@ -198,31 +110,7 @@
       <option name="project" value="LOCAL" />
       <updated>1727663725908</updated>
     </task>
-    <task id="LOCAL-00004" summary="change: gameMap to graveitePlain">
-      <option name="closed" value="true" />
-      <created>1727924094427</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1727924094427</updated>
-    </task>
-    <task id="LOCAL-00005" summary="unversioned file">
-      <option name="closed" value="true" />
-      <created>1727924309081</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1727924309081</updated>
-    </task>
-    <task id="LOCAL-00006" summary="change: location of shortsword and gate">
-      <option name="closed" value="true" />
-      <created>1727924354525</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1727924354525</updated>
-    </task>
-    <option name="localTasksCounter" value="7" />
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -239,9 +127,6 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="test" />
     <MESSAGE value="Removed unnecessary checking for weaponart." />
-    <MESSAGE value="change: gameMap to graveitePlain" />
-    <MESSAGE value="change: location of shortsword and gate" />
-    <MESSAGE value="unversioned file" />
-    <option name="LAST_COMMIT_MESSAGE" value="unversioned file" />
+    <option name="LAST_COMMIT_MESSAGE" value="Removed unnecessary checking for weaponart." />
   </component>
 </project>

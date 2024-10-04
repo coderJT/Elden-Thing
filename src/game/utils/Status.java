@@ -10,5 +10,6 @@ package game.utils;
  */
 public enum Status {
     HOSTILE_TO_ENEMY,
-    FOLLOWED_BY_ENEMY
+    // FOLLOWED_BY_ENEMY,
+    FOLLOWING_PLAYER
 }
