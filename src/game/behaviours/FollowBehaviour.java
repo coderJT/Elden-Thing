@@ -40,8 +40,9 @@ public class FollowBehaviour implements Behaviour {
      */
     @Override
     public Action getAction(Actor actor, GameMap map) {
-        if(!map.contains(target) || !map.contains(actor))
+        if(!map.contains(target) || !map.contains(actor)) {
             return null;
+        }
 
         Location here = map.locationOf(actor);
         Location there = map.locationOf(target);
