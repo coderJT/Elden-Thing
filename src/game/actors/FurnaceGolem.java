@@ -20,12 +20,6 @@ import java.util.TreeMap;
 public class FurnaceGolem extends Enemy {
 
     /**
-     * A map of behaviours that the Furnace Golem can do
-     */
-    private Map<Integer, Behaviour> behaviours = new TreeMap<>();
-
-
-    /**
      * Constructor.
      *
      * @param actor the actor that the Furnace Golem will stomp or follow

@@ -62,34 +62,13 @@ public class Stomp extends IntrinsicWeapon {
         for (Exit exit: here.getExits()) {
             if (exit.getDestination().containsAnActor()) {
                 exit.getDestination().getActor().hurt(EXPLOSION_DAMAGE);
-                if (exit.getDestination().getGround().hasCapability(Ability.BURNABLE)) {
-                    System.out.println(exit.getDestination().getGround());
-                    exit.getDestination().setGround(new Fire(exit.getDestination().getGround(), map));
-                }
+            }
+
+            if (exit.getDestination().getGround().hasCapability(Ability.BURNABLE)) {
+                exit.getDestination().setGround(new Fire(exit.getDestination().getGround(), map, 5));
             }
         }
         return result + "\n" + attacker + "'s stomp has resulted in a shockwave";
-
-//        Random rand = new Random();
-//        String result = "";
-//
-//
-//        if (!(rand.nextInt(HUNDRED_PERCENT) < this.hitRate)) {
-//            return attacker + " misses the stomp on " + target + ".";
-//        }
-//
-//        target.hurt(damage);
-//        result = String.format("%s %s %s for %d damage", attacker, verb, target, damage);
-//        if (!target.isConscious()) {
-//            result += "\n" + target.unconscious(attacker, map) + "\n";
-//        }
-//
-//        if (rand.nextInt(HUNDRED_PERCENT) < CHANCE_OF_EXPLOSION) {
-//            ExplosionAction explosion = new ExplosionAction(attacker);
-//            result += "\n" + explosion.execute(attacker, map);
-//        }
-//
-//        return result;
     }
 
 }

@@ -4,46 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7cfb7f62-173a-43ee-a14b-9cb28f947905" name="Changes" comment="unversioned file">
-      <change afterPath="$PROJECT_DIR$/2099a2.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment-2/game/grounds/Graveyard.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/Application.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/actions/AttackAction.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/actors/Enemy.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/actors/FurnaceGolem.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/actors/ManFly.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/actors/Player.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/actors/Spirit.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/effects/PoisonEffect.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/spawnables/ManFlySpawn.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/spawnables/Spawnable.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/spawnables/Spawner.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/spawnables/SpiritSpawn.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/weapons/Sting.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Assignment2/game/weapons/Stomp.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/actors/Enemy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/actors/ManFly.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/actors/Spirit.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/grounds/Graveyard.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/spawnables/ManFlySpawn.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/spawnables/Spawnable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/spawnables/Spawner.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/spawnables/SpiritSpawn.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/weapons/Sting.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/game/weapons/Stomp.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment-2/game/behaviours/AttackBehaviour.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Assignment-2/game/behaviours/AttackBehaviour.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment-2/game/behaviours/FollowBehaviour.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Assignment-2/game/behaviours/FollowBehaviour.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment-2/game/utils/Maps.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Assignment-2/game/utils/Maps.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Assignment-2/game/utils/Status.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Assignment-2/game/utils/Status.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/Application.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/actors/FurnaceGolem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/actors/FurnaceGolem.java" afterDir="false" />
+    <list default="true" id="7cfb7f62-173a-43ee-a14b-9cb28f947905" name="Changes" comment="Removed unnecessary checking for weaponart.">
       <change beforePath="$PROJECT_DIR$/src/game/behaviours/AttackBehaviour.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/behaviours/AttackBehaviour.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/behaviours/FollowBehaviour.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/behaviours/FollowBehaviour.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/effects/PoisonEffect.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/effects/PoisonEffect.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/utils/Maps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/utils/Maps.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/game/utils/Status.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/game/utils/Status.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -73,7 +35,7 @@
     </favorite-branches>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="blau" />
+        <entry key="$PROJECT_DIR$" value="main" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -91,18 +53,13 @@
   "keyToString": {
     "Application.Application.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "Merging main",
+    "git-widget-placeholder": "blau",
     "kotlin-language-version-configured": "true",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/docs/design/assignment2/sequence_diagram" />
-    </key>
-  </component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="project" />
@@ -151,31 +108,7 @@
       <option name="project" value="LOCAL" />
       <updated>1727663725908</updated>
     </task>
-    <task id="LOCAL-00004" summary="change: gameMap to graveitePlain">
-      <option name="closed" value="true" />
-      <created>1727924094427</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1727924094427</updated>
-    </task>
-    <task id="LOCAL-00005" summary="unversioned file">
-      <option name="closed" value="true" />
-      <created>1727924309081</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1727924309081</updated>
-    </task>
-    <task id="LOCAL-00006" summary="change: location of shortsword and gate">
-      <option name="closed" value="true" />
-      <created>1727924354525</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1727924354525</updated>
-    </task>
-    <option name="localTasksCounter" value="7" />
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -192,9 +125,6 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="test" />
     <MESSAGE value="Removed unnecessary checking for weaponart." />
-    <MESSAGE value="change: gameMap to graveitePlain" />
-    <MESSAGE value="change: location of shortsword and gate" />
-    <MESSAGE value="unversioned file" />
-    <option name="LAST_COMMIT_MESSAGE" value="unversioned file" />
+    <option name="LAST_COMMIT_MESSAGE" value="Removed unnecessary checking for weaponart." />
   </component>
 </project>

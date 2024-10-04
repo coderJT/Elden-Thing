@@ -49,32 +49,21 @@ public class AttackBehaviour implements Behaviour {
      */
     @Override
     public Action getAction(Actor actor, GameMap map){
+        Location actorLocation = map.locationOf(actor);
+        Location targetLocation = map.locationOf(target);
 
-//        Location actorLocation = map.locationOf(actor);
-//        Location targetLocation = map.locationOf(target);
-//
-//        int horizontalDistance = Math.abs(actorLocation.x() - targetLocation.x());
-//        int verticalDistance = Math.abs(actorLocation.y() - targetLocation.y());
-//
-//        // check if the target is at the surroudings of the actor in the same game map
-//        if ((horizontalDistance <= ADJACENT_DISTANCE && verticalDistance <= ADJACENT_DISTANCE)
-//                && !(horizontalDistance == NO_DISTANCE && verticalDistance == NO_DISTANCE)
-//               && (map.locationOf(actor).map() == map.locationOf(target).map())) {
-//            //target.addCapability(Status.FOLLOWED_BY_ENEMY);
-//            actor.addCapability(Status.FOLLOWING_PLAYER);
-//            AttackAction attackAction = new AttackAction(target);
-//            // return actor.getIntrinsicWeapon().attack(actor, target, map);
-//            return attackAction;
-//        }
-//        return null;
-        Location here = map.locationOf(actor);
+        int horizontalDistance = Math.abs(actorLocation.x() - targetLocation.x());
+        int verticalDistance = Math.abs(actorLocation.y() - targetLocation.y());
 
-        for (Exit exit: here.getExits()) {
-            Location destination = exit.getDestination();
-            if (destination.containsAnActor() && destination.getActor().equals(target)
-                && map.locationOf(actor) == map.locationOf(target)) {
-                return new AttackAction(destination.getActor());
-            }
+        // check if the target is at the surroudings of the actor in the same game map
+        if ((horizontalDistance <= ADJACENT_DISTANCE && verticalDistance <= ADJACENT_DISTANCE)
+                && !(horizontalDistance == NO_DISTANCE && verticalDistance == NO_DISTANCE)
+               && (map.locationOf(actor).map() == map.locationOf(target).map())) {
+            //target.addCapability(Status.FOLLOWED_BY_ENEMY);
+            actor.addCapability(Status.FOLLOWING_PLAYER);
+            AttackAction attackAction = new AttackAction(target);
+            // return actor.getIntrinsicWeapon().attack(actor, target, map);
+            return attackAction;
         }
         return null;
     }
