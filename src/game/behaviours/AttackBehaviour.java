@@ -72,6 +72,7 @@ public class AttackBehaviour implements Behaviour {
         for (Exit exit: here.getExits()) {
             Location destination = exit.getDestination();
             if (destination.containsAnActor() && destination.getActor().equals(target)) {
+                actor.addCapability(Status.FOLLOWING_PLAYER);
                 return new AttackAction(destination.getActor());
             }
         }
