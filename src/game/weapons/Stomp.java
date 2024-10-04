@@ -1,9 +1,12 @@
 package game.weapons;
 
 import edu.monash.fit2099.engine.actors.Actor;
+import edu.monash.fit2099.engine.positions.Exit;
 import edu.monash.fit2099.engine.positions.GameMap;
+import edu.monash.fit2099.engine.positions.Location;
 import edu.monash.fit2099.engine.weapons.IntrinsicWeapon;
-import game.actions.ExplosionAction;
+import game.grounds.Fire;
+import game.utils.Ability;
 
 import java.util.Random;
 
@@ -26,6 +29,12 @@ public class Stomp extends IntrinsicWeapon {
     private final int CHANCE_OF_EXPLOSION = 10;
 
     /**
+     * Damage from the explosion
+     */
+    private final int EXPLOSION_DAMAGE = 50;
+
+
+    /**
      * Constructor for stomp.
      */
     public Stomp() {
@@ -42,27 +51,45 @@ public class Stomp extends IntrinsicWeapon {
      */
     @Override
     public String attack(Actor attacker, Actor target, GameMap map) {
-
+        String result = super.attack(attacker, target, map);
         Random rand = new Random();
-        String result = "";
-
-
-        if (!(rand.nextInt(HUNDRED_PERCENT) < this.hitRate)) {
-            return attacker + " misses the stomp on " + target + ".";
+        if (!(rand.nextInt(HUNDRED_PERCENT) < CHANCE_OF_EXPLOSION)) {
+            return result + "\n" + attacker + " misses the explosion";
         }
 
-        target.hurt(damage);
-        result = String.format("%s %s %s for %d damage", attacker, verb, target, damage);
-        if (!target.isConscious()) {
-            result += "\n" + target.unconscious(attacker, map) + "\n";
-        }
+        Location here = map.locationOf(attacker);
 
-        if (rand.nextInt(HUNDRED_PERCENT) < CHANCE_OF_EXPLOSION) {
-            ExplosionAction explosion = new ExplosionAction(attacker);
-            result += "\n" + explosion.execute(attacker, map);
+        for (Exit exit: here.getExits()) {
+            if (exit.getDestination().containsAnActor()) {
+                exit.getDestination().getActor().hurt(EXPLOSION_DAMAGE);
+                if (exit.getDestination().getGround().hasCapability(Ability.BURNABLE)) {
+                    System.out.println(exit.getDestination().getGround());
+                    exit.getDestination().setGround(new Fire(exit.getDestination().getGround(), map));
+                }
+            }
         }
+        return result + "\n" + attacker + "'s stomp has resulted in a shockwave";
 
-        return result;
+//        Random rand = new Random();
+//        String result = "";
+//
+//
+//        if (!(rand.nextInt(HUNDRED_PERCENT) < this.hitRate)) {
+//            return attacker + " misses the stomp on " + target + ".";
+//        }
+//
+//        target.hurt(damage);
+//        result = String.format("%s %s %s for %d damage", attacker, verb, target, damage);
+//        if (!target.isConscious()) {
+//            result += "\n" + target.unconscious(attacker, map) + "\n";
+//        }
+//
+//        if (rand.nextInt(HUNDRED_PERCENT) < CHANCE_OF_EXPLOSION) {
+//            ExplosionAction explosion = new ExplosionAction(attacker);
+//            result += "\n" + explosion.execute(attacker, map);
+//        }
+//
+//        return result;
     }
 
 }
