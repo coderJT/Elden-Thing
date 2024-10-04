@@ -9,3 +9,14 @@
   MM     ,M   MM     ,M   MM    ,dP' MM     ,M   M     YMM           MM        MM      MM    MM    M     YMM `Mb.     MM  
 .JMMmmmmMMM .JMMmmmmMMM .JMMmmmdP' .JMMmmmmMMM .JML.    YM         .JMML.    .JMML.  .JMML..JMML..JML.    YM   `"bmmmdPY  
 ```
+
+Applied16_Group2
+Team members:
+- Bryan
+- Justin
+- Wei Liang
+
+Contribution log
+https://docs.google.com/spreadsheets/d/1yGkH4KmDzxEfNL4CIApM5ASEGGFUCKPKFWRZLG2j3Ew/edit?gid=1000079367#gid=1000079367
+
+Please click on Assignment 2 Contribution log.
