@@ -90,8 +90,8 @@ public class Application {
         Player player = new Player("Tarnished", '@', 150, 100, 5);
         world.addPlayer(player, gravesitePlain.at(7, 4));
 
-//        gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
-        gravesitePlain.at(8, 7).addActor(new FurnaceGolem(player));
+        gravesitePlain.at(42, 4).addActor(new FurnaceGolem(player));
+//        gravesitePlain.at(8, 7).addActor(new FurnaceGolem(player));
 
         // manually set 5 graveyards in Belurat Tower game map
         beluratTower.at(1, 1).setGround(new Graveyard(new SpiritSpawn(beluratTower, player)));
@@ -108,14 +108,5 @@ public class Application {
         beluratSewers.at(6, 6).setGround(new Graveyard(new ManFlySpawn(beluratSewers, player)));
 
         world.run();
-
-        for (String line : FancyMessage.YOU_DIED.split("\n")) {
-            new Display().println(line);
-            try {
-                Thread.sleep(200);
-            } catch (Exception exception) {
-                exception.printStackTrace();
-            }
-        }
     }
 }
