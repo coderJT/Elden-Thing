@@ -68,8 +68,9 @@ public class Enemy extends Actor {
     public Action playTurn(ActionList actions, Action lastAction, GameMap map, Display display) {
         for (Behaviour behaviour : behaviours.values()) {
             Action action = behaviour.getAction(this, map);
-            if(action != null)
+            if(action != null) {
                 return action;
+            }
         }
         return new DoNothingAction();
     }
@@ -86,11 +87,11 @@ public class Enemy extends Actor {
         ActionList actions = new ActionList();
         if (otherActor.hasCapability(Status.HOSTILE_TO_ENEMY)) {
             actions.add(new AttackAction(this, direction));
-            for (Item item : otherActor.getItemInventory()) {
-                if (item.hasCapability(Ability.CAN_ATTACK)) {
-                    actions.add(new AttackAction(this, direction, (Weapon) item));
-                }
-            }
+//            for (Item item : otherActor.getItemInventory()) {
+//                if (item.hasCapability(Ability.CAN_ATTACK)) {
+//                    actions.add(new AttackAction(this, direction, (Weapon) item));
+//                }
+//            }
         }
         return actions;
     }
