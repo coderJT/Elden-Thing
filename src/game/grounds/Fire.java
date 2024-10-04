@@ -5,7 +5,6 @@ import edu.monash.fit2099.engine.positions.GameMap;
 import edu.monash.fit2099.engine.positions.Ground;
 import edu.monash.fit2099.engine.positions.Location;
 import game.utils.Ability;
-import game.actions.BurnAction;
 
 /**
  * A class that represents Fire in the game.
@@ -48,16 +47,21 @@ public class Fire extends Ground {
     private final int BEGINNING_TICK = 0;
 
     /**
+     * Damage by the fire
+     */
+    private int damage;
+
+    /**
      * Constructor.
      * @param originalGround the original ground before the fire is created
      * @param map the map that the fire is on
      */
-    public Fire(Ground originalGround, GameMap map) {
+    public Fire(Ground originalGround, GameMap map, int damage) {
         super('w', "Fire");
         this.turn = BEGINNING_TICK;
         this.originalGround = originalGround;
         this.map = map;
-        this.addCapability(Ability.BURNABLE);
+        this.damage = damage;
     }
 
     /**
@@ -71,7 +75,7 @@ public class Fire extends Ground {
         // burn damage will happen on a burnable Actor at the following tick after the fire is created
         if (turn >= START_BURN_TICK && turn <= TURNS_TO_LAST && location.containsAnActor()) {
             if (location.getActor().hasCapability(Ability.BURNABLE)){
-                burnAttack(location.getActor());
+                location.getActor().hurt(damage);
             }
         }
 
@@ -88,17 +92,5 @@ public class Fire extends Ground {
     @Override
     public boolean canActorEnter(Actor actor) {
         return originalGround.canActorEnter(actor);
-    }
-
-    /**
-     * Apply burn damage to the Actor if the Actor is burnable
-     * @param actor The actor that will be burned
-     */
-    public void burnAttack(Actor actor) {
-        if (actor.hasCapability(Ability.BURNABLE)){
-            BurnAction burnAction = new BurnAction(actor);
-            burnAction.execute(actor,this.map);
-
-        }
     }
 }

@@ -71,8 +71,7 @@ public class AttackBehaviour implements Behaviour {
 
         for (Exit exit: here.getExits()) {
             Location destination = exit.getDestination();
-            if (destination.containsAnActor() && destination.getActor().equals(target)
-                && map.locationOf(actor) == map.locationOf(target)) {
+            if (destination.containsAnActor() && destination.getActor().equals(target)) {
                 return new AttackAction(destination.getActor());
             }
         }
